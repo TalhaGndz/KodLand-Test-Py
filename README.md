@@ -34,7 +34,7 @@ Göreviniz dolapları araştırarak anahtarı bulmak ve çıkış kapısını a�
 
 | Tuş | Görev |
 |------|--------|
-| W A S D / Yön Tuşları | Hareket |
+| Yön Tuşları | Hareket |
 | E | Dolabı araştır / Kapıyı aç |
 | SPACE | Hikaye ekranını geç |
 | R | Yeniden başlat / Ana menüye dön |
